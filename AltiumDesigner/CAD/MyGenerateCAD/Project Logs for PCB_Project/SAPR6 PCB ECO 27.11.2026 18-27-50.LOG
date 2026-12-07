@@ -1,0 +1,81 @@
+Added Component: Designator=C3(C0402)
+Added Component: Designator=C9(FP-C0402-BB-IPC_B)
+Added Component: Designator=C14(C2512)
+Added Component: Designator=D1(GESC-DO-214AA-2_V)
+Added Component: Designator=D2(FP-403AF-MFG)
+Add object: Класс не зарегистрирован
+Added Component: Designator=D3(FP-403AF-MFG)
+Add object: Разрушительный сбой
+Added Component: Designator=L1(FP-LQH3NPH_ME-MFG)
+Added Component: Designator=Q1(FP-TO-247-3-MFG)
+Added Component: Designator=Q2(FP-TO-247-3-MFG)
+Added Component: Designator=Q3(FP-TO-247-3-MFG)
+Added Component: Designator=Q4(FP-TO-247-3-MFG)
+Added Component: Designator=U1(PW0028A_N)
+Add object: Разрушительный сбой
+Add Pin To Net: Unknown Pin: Pin C3-1
+Add Pin To Net: Unknown Pin: Pin C3-2
+Add Pin To Net: Unknown Pin: Pin C9-1
+Add Pin To Net: Unknown Pin: Pin C9-2
+Add Pin To Net: Unknown Pin: Pin C14-1
+Add Pin To Net: Unknown Pin: Pin C14-2
+Add Pin To Net: Unknown Pin: Pin D1-1
+Add Pin To Net: Unknown Pin: Pin D1-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Add Pin To Net: Unknown Pin: Pin Q1-1
+Add Pin To Net: Unknown Pin: Pin Q1-2
+Add Pin To Net: Unknown Pin: Pin Q1-3
+Add Pin To Net: Unknown Pin: Pin Q2-1
+Add Pin To Net: Unknown Pin: Pin Q2-2
+Add Pin To Net: Unknown Pin: Pin Q2-3
+Add Pin To Net: Unknown Pin: Pin Q3-1
+Add Pin To Net: Unknown Pin: Pin Q3-2
+Add Pin To Net: Unknown Pin: Pin Q3-3
+Add Pin To Net: Unknown Pin: Pin Q4-1
+Add Pin To Net: Unknown Pin: Pin Q4-2
+Add Pin To Net: Unknown Pin: Pin Q4-3
+Add Pin To Net: Unknown Pin: Pin U1-1
+Add Pin To Net: Unknown Pin: Pin U1-2
+Add Pin To Net: Unknown Pin: Pin U1-3
+Add Pin To Net: Unknown Pin: Pin U1-4
+Add Pin To Net: Unknown Pin: Pin U1-5
+Add Pin To Net: Unknown Pin: Pin U1-6
+Add Pin To Net: Unknown Pin: Pin U1-7
+Add Pin To Net: Unknown Pin: Pin U1-8
+Add Pin To Net: Unknown Pin: Pin U1-9
+Add Pin To Net: Unknown Pin: Pin U1-10
+Add Pin To Net: Unknown Pin: Pin U1-11
+Add Pin To Net: Unknown Pin: Pin U1-12
+Add Pin To Net: Unknown Pin: Pin U1-13
+Add Pin To Net: Unknown Pin: Pin U1-14
+Add Pin To Net: Unknown Pin: Pin U1-15
+Add Pin To Net: Unknown Pin: Pin U1-16
+Add Pin To Net: Unknown Pin: Pin U1-17
+Add Pin To Net: Unknown Pin: Pin U1-18
+Add Pin To Net: Unknown Pin: Pin U1-19
+Add Pin To Net: Unknown Pin: Pin U1-20
+Add Pin To Net: Unknown Pin: Pin U1-21
+Add Pin To Net: Unknown Pin: Pin U1-22
+Add Pin To Net: Unknown Pin: Pin U1-23
+Add Pin To Net: Unknown Pin: Pin U1-24
+Add Pin To Net: Unknown Pin: Pin U1-25
+Add Pin To Net: Unknown Pin: Pin U1-26
+Add Pin To Net: Unknown Pin: Pin U1-27
+Add Pin To Net: Unknown Pin: Pin U1-28
+Add Class Member: Failed to add class member : Component C3
+Add Class Member: Failed to add class member : Component C9
+Add Class Member: Failed to add class member : Component C14
+Add Class Member: Failed to add class member : Component D1 1 A 100 V
+Add Class Member: Failed to add class member : Component D2 MBRS140T3
+Add Class Member: Failed to add class member : Component D3 MBRS140T3
+Add Class Member: Failed to add class member : Component L1 PE-53652
+Add Class Member: Failed to add class member : Component Q1
+Add Class Member: Failed to add class member : Component Q2
+Add Class Member: Failed to add class member : Component Q3
+Add Class Member: Failed to add class member : Component Q4
+Add Class Member: Failed to add class member : Component U1 LM2640

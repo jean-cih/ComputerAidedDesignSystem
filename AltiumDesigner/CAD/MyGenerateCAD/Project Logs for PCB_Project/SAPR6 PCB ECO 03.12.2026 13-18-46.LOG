@@ -1,0 +1,22 @@
+Added Pin To Net: NetName=X2 Pin=C1-1
+Added Pin To Net: NetName=X2 Pin=R6-2
+Added Pin To Net: NetName=X2 Pin=U1-22
+Change Net Name : Old Net Name=X1 New Net Name=VIN
+Change Net Name : Old Net Name=X2 New Net Name=OUTPUT
+Change Net Name : Old Net Name=X3 New Net Name=OUTPUT #1
+Change Net Name : Old Net Name=X5 New Net Name=2.5V
+Change Net Name : Old Net Name=X8 New Net Name=OUTPUT #2
+Change Net Name : Old Net Name=X9 New Net Name=ON/O\F\F\2
+Change Net Name : Old Net Name=X10 New Net Name=S\D\
+Change Net Name : Old Net Name=X11 New Net Name=ON/O\F\F\1
+Added Pin To Net: NetName=VLIN Pin=C8-1
+Added Pin To Net: NetName=VLIN Pin=C11-2
+Added Pin To Net: NetName=VLIN Pin=U1-18
+Added Pin To Net: NetName=VLIN Pin=U1-25
+Added Net: Name=VLIN
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_4
+Added Rule: Name=Schematic Supply Nets_5
+Added Rule: Name=Schematic Supply Nets_6

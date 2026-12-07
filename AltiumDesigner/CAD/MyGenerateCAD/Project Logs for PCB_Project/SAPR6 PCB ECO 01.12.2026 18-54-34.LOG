@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=NetC8_2 Pin=Q2-2
+Removed Pin From Net: NetName=PWR GND Pin=Q2-3
+Removed Member From Class: ClassName=sapr6 Member=Q2
+Added Component: Designator=C3(FP-C0402-BB-IPC_A)
+Added Component: Designator=C9(FP-C0402-BB-IPC_A)
+Added Component: Designator=C14(FP-C0402-BB-IPC_A)
+Added Component: Designator=D1(GESC-DO-214AA-2_V)
+Added Component: Designator=D2(FP-403AF-MFG)
+Add object: Класс не зарегистрирован
+Added Component: Designator=D3(FP-403AF-MFG)
+Add object: Разрушительный сбой
+Added Component: Designator=L1(FP-LQH3NPH_ME-MFG)
+Add Pin To Net: Unknown Pin: Pin C3-1
+Add Pin To Net: Unknown Pin: Pin C3-2
+Add Pin To Net: Unknown Pin: Pin C9-1
+Add Pin To Net: Unknown Pin: Pin C9-2
+Add Pin To Net: Unknown Pin: Pin C14-1
+Add Pin To Net: Unknown Pin: Pin C14-2
+Add Pin To Net: Unknown Pin: Pin D1-1
+Add Pin To Net: Unknown Pin: Pin D1-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Added Pin To Net: NetName=NetC11_1 Pin=L1-1
+Added Pin To Net: NetName=NetL1_2 Pin=L1-2
+Add Class Member: Failed to add class member : Component C3
+Add Class Member: Failed to add class member : Component C9
+Add Class Member: Failed to add class member : Component C14
+Add Class Member: Failed to add class member : Component D1 1 A 100 V
+Add Class Member: Failed to add class member : Component D2 MBRS140T3
+Add Class Member: Failed to add class member : Component D3 MBRS140T3
+Added Member To Class: ClassName=sapr6 Member=Component L1 PE-53652
