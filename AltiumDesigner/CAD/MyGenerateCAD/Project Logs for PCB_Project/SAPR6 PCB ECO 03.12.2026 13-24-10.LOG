@@ -1,6 +1,0 @@
-Added Component: Designator=T1(SMD-10_CTX03-12758)
-Added Pin To Net: NetName=NetR5_1 Pin=T1-1
-Added Pin To Net: NetName=NetR5_1 Pin=T1-2
-Added Pin To Net: NetName=NetD1_1 Pin=T1-3
-Added Pin To Net: NetName=NetC8_2 Pin=T1-4
-Added Member To Class: ClassName=sapr6 Member=Component T1
